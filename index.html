@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Make your favourite egg</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="mainContainer">
+      <div id="header">
+        <h1>Let's boil eggs!</h1>
+      </div>
+      <div id="text">
+        <p>
+          Before you press the button, add some salt to water.
+          <br />
+          Gently place eggs in the coocking pot with enough cold water.
+          <br />
+          Press the button
+        </p>
+      </div>
+      <div id="btn-container">
+        <button id="soft" class="btn">Soft-cooked</button>
+        <button id="medium" class="btn">Medium-cooked</button>
+        <button id="hard" class="btn">Hard-cooked</button>
+      </div>
+      <div id="back">
+        <button class="btn back">Back</button>
+      </div>
+    </div>
+    <audio
+      autoplay
+      loop
+      id="audio"
+      src="11072-bulkanja-zelja-v-kotle.mp3"
+    ></audio>
+    <video autoplay loop muted defaultMuted playsinline id="myVideo">
+      <source
+        src="2197175848.mp4"
+        type="video/mp4"
+      />
+    </video>
+    <script src="script.js"></script>
+  </body>
+</html>
